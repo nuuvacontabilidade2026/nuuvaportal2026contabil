@@ -1,0 +1,1685 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Nuvva Contabilidade | Contabilidade e Auditoria</title>
+
+  <meta name="description" content="A Nuvva Contabilidade atua com contabilidade, consultoria em gestão empresarial, apoio administrativo e consultoria e auditoria contábil e tributária em Brejinho, Rio Grande do Norte.">
+  <meta name="author" content="Nuvva Contabilidade LTDA">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Nuvva Contabilidade">
+  <meta property="og:description" content="Contabilidade, consultoria empresarial e auditoria contábil e tributária.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1600&q=85">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2320292b'/%3E%3Cpath d='M22 28h56L22 72h56' fill='none' stroke='%23e3a84c' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #20292b;
+      --ink-soft: #334143;
+      --gold: #e3a84c;
+      --gold-dark: #b77a22;
+      --teal: #286b68;
+      --cream: #fbf8f1;
+      --sand: #f1eadc;
+      --text: #344344;
+      --muted: #75817f;
+      --border: #e3ded3;
+      --white: #ffffff;
+      --radius: 24px;
+      --shadow: 0 18px 50px rgba(32, 41, 43, .13);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--cream);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .navbar-brand {
+      color: var(--ink);
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
+    }
+
+    .navbar {
+      background: rgba(251, 248, 241, .96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      color: var(--ink);
+      text-decoration: none;
+      line-height: 1.05;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
+    }
+
+    .brand-subtitle {
+      display: block;
+      margin-top: .25rem;
+      color: var(--teal);
+      font-size: .58rem;
+      letter-spacing: .12em;
+      font-weight: 800;
+    }
+
+    .nav-link {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .nav-link:hover {
+      color: var(--gold-dark);
+    }
+
+    .btn-primary {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+    }
+
+    .btn-primary:hover {
+      background: #95621c;
+      border-color: #95621c;
+    }
+
+    .btn-outline-light:hover {
+      color: var(--ink);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 730px;
+      display: flex;
+      align-items: center;
+      padding: 135px 0 95px;
+      overflow: hidden;
+      color: #fff;
+      background:
+        linear-gradient(105deg, rgba(32, 41, 43, .98), rgba(32, 41, 43, .80), rgba(40, 107, 104, .38)),
+        url("https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1800&q=85")
+        center / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      bottom: -180px;
+      width: 460px;
+      height: 460px;
+      border: 1px solid rgba(227, 168, 76, .35);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 35px rgba(227, 168, 76, .08),
+        0 0 0 70px rgba(227, 168, 76, .05);
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      max-width: 850px;
+      color: #fff;
+      font-size: clamp(2.4rem, 6vw, 5rem);
+      line-height: 1.05;
+      letter-spacing: -.04em;
+      animation: fadeUp .8s ease both;
+    }
+
+    .hero p {
+      max-width: 680px;
+      color: rgba(255,255,255,.86);
+      font-size: 1.12rem;
+      animation: fadeUp .8s .12s ease both;
+    }
+
+    .hero-actions {
+      animation: fadeUp .8s .22s ease both;
+    }
+
+    .eyebrow {
+      margin-bottom: 1rem;
+      color: var(--gold-dark);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .hero .eyebrow,
+    .dark-section .eyebrow,
+    .contact-section .eyebrow {
+      color: #f1c979;
+    }
+
+    .section {
+      padding: 105px 0;
+    }
+
+    .section-sand {
+      background: var(--sand);
+    }
+
+    .section-title {
+      max-width: 760px;
+      margin-bottom: 3rem;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .service-card,
+    .info-card,
+    .contact-card {
+      height: 100%;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 8px 28px rgba(32, 41, 43, .045);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .service-card:hover,
+    .info-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-card {
+      position: relative;
+      padding: 2rem;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 85px;
+      height: 5px;
+      background: var(--gold);
+    }
+
+    .icon-box {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 1.25rem;
+      border-radius: 17px;
+      color: var(--ink);
+      background: #f5e5c3;
+      font-size: 1.4rem;
+    }
+
+    .service-card p,
+    .info-card p {
+      color: var(--muted);
+    }
+
+    .image-card {
+      width: 100%;
+      min-height: 430px;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .check-list {
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: .7rem;
+      margin-bottom: .9rem;
+    }
+
+    .check-list i {
+      color: var(--teal);
+      font-size: 1.2rem;
+    }
+
+    .dark-section {
+      color: #fff;
+      background: var(--ink);
+    }
+
+    .dark-section h2,
+    .dark-section h3 {
+      color: #fff;
+    }
+
+    .dark-section p {
+      color: rgba(255,255,255,.76);
+    }
+
+    .identity-card {
+      height: 100%;
+      padding: 2.2rem;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius);
+      background: var(--ink-soft);
+    }
+
+    .identity-card ul {
+      padding-left: 1.15rem;
+    }
+
+    .identity-card li {
+      margin-bottom: .6rem;
+      color: rgba(255,255,255,.8);
+    }
+
+    .step {
+      position: relative;
+      padding-left: 4.4rem;
+    }
+
+    .step-number {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--ink);
+      background: var(--gold);
+      font-weight: 800;
+    }
+
+    .accordion-item {
+      margin-bottom: .8rem;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 15px !important;
+    }
+
+    .accordion-button {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .accordion-button:not(.collapsed) {
+      color: var(--gold-dark);
+      background: var(--sand);
+      box-shadow: none;
+    }
+
+    .contact-section {
+      color: #fff;
+      background:
+        linear-gradient(120deg, rgba(32, 41, 43, .98), rgba(40, 107, 104, .9)),
+        url("https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1600&q=85")
+        center / cover no-repeat;
+    }
+
+    .contact-section h2,
+    .contact-section p {
+      color: #fff;
+    }
+
+    .contact-card {
+      padding: 2rem;
+    }
+
+    .form-control,
+    .form-select {
+      padding: .85rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--gold-dark);
+      box-shadow: 0 0 0 .2rem rgba(227, 168, 76, .18);
+    }
+
+    .policy {
+      border-top: 1px solid var(--border);
+    }
+
+    .policy h3 {
+      margin-top: 1.6rem;
+      font-size: 1.15rem;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    footer {
+      color: rgba(255,255,255,.72);
+      background: #182021;
+    }
+
+    footer h5 {
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    footer a {
+      color: rgba(255,255,255,.76);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    .cookie-banner {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      left: 1rem;
+      z-index: 1050;
+      display: none;
+      padding: 1.2rem;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 15px 50px rgba(0,0,0,.18);
+    }
+
+    .cookie-banner.show {
+      display: block;
+    }
+
+    .preference-panel {
+      display: none;
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .preference-panel.show {
+      display: block;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 900;
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      background: #168c61;
+      box-shadow: 0 10px 25px rgba(22, 140, 97, .28);
+      font-size: 1.55rem;
+      text-decoration: none;
+      transition: transform .2s ease;
+    }
+
+    .floating-whatsapp:hover {
+      color: #fff;
+      transform: translateY(-4px);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 767px) {
+      .hero {
+        min-height: 700px;
+        padding-top: 120px;
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .image-card {
+        min-height: 300px;
+      }
+
+      .cookie-banner {
+        right: .6rem;
+        bottom: .6rem;
+        left: .6rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Nuvva Contabilidade",
+    "legalName": "Nuvva Contabilidade LTDA",
+    "taxID": "68.343.957/0001-74",
+    "description": "Atividades de contabilidade, consultoria em gestão empresarial, apoio administrativo e consultoria e auditoria contábil e tributária.",
+    "telephone": "+55 84 98670-1534",
+    "email": "nuvvacontabilidade@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Sol Nascente, s/n",
+      "addressLocality": "Brejinho",
+      "addressRegion": "RN",
+      "postalCode": "59219-000",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Navegação principal">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio" aria-label="Nuvva Contabilidade">
+        <svg class="logo-mark" viewBox="0 0 100 100" role="img" aria-label="Logo Nuvva Contabilidade">
+          <rect width="100" height="100" rx="24" fill="#20292b"/>
+          <path d="M22 28h56L22 72h56"
+                fill="none"
+                stroke="#e3a84c"
+                stroke-width="9"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+          <path d="M67 28v44"
+                fill="none"
+                stroke="#fff"
+                stroke-width="7"
+                stroke-linecap="round"/>
+        </svg>
+
+        <span>
+          NUVVA
+          <small class="brand-subtitle">CONTABILIDADE</small>
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal"
+        aria-expanded="false"
+        aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#servicos">Serviços</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#empresa">A empresa</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#faq">Dúvidas</a>
+          </li>
+
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-primary rounded-pill px-4" href="#contato">
+              Fale conosco
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="col-lg-9">
+          <div class="eyebrow">Contabilidade e consultoria empresarial</div>
+
+          <h1>
+            Informação confiável para apoiar decisões mais organizadas.
+          </h1>
+
+          <p class="mt-4">
+            A Nuvva Contabilidade atua com contabilidade, consultoria em gestão
+            empresarial, apoio administrativo e consultoria e auditoria contábil
+            e tributária.
+          </p>
+
+          <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+            <a href="#contato" class="btn btn-primary btn-lg rounded-pill px-4">
+              Solicitar informações
+            </a>
+
+            <a href="#servicos" class="btn btn-outline-light btn-lg rounded-pill px-4">
+              Conhecer serviços
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Áreas de atuação</div>
+
+          <h2>
+            Apoio contábil e empresarial para diferentes necessidades
+          </h2>
+
+          <p>
+            Conheça as atividades registradas da empresa. O escopo, a
+            disponibilidade e as condições do atendimento devem ser confirmados
+            diretamente com a equipe.
+          </p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="icon-box">
+                <i class="bi bi-journal-check" aria-hidden="true"></i>
+              </div>
+
+              <h3 class="h5">Atividades de contabilidade</h3>
+
+              <p>
+                Organização e acompanhamento das informações contábeis
+                da empresa conforme a demanda apresentada.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="icon-box">
+                <i class="bi bi-search" aria-hidden="true"></i>
+              </div>
+
+              <h3 class="h5">Consultoria e auditoria</h3>
+
+              <p>
+                Consultoria e auditoria contábil e tributária de acordo
+                com o escopo contratado e as necessidades do negócio.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="icon-box">
+                <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+              </div>
+
+              <h3 class="h5">Gestão empresarial</h3>
+
+              <p>
+                Orientação relacionada à gestão empresarial e à organização
+                das informações para apoiar o negócio.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="icon-box">
+                <i class="bi bi-folder2-open" aria-hidden="true"></i>
+              </div>
+
+              <h3 class="h5">Apoio administrativo</h3>
+
+              <p>
+                Serviços combinados de escritório e apoio administrativo
+                conforme a necessidade apresentada.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="icon-box">
+                <i class="bi bi-clipboard-data" aria-hidden="true"></i>
+              </div>
+
+              <h3 class="h5">Análise de informações</h3>
+
+              <p>
+                Atendimento orientado à compreensão dos dados e das rotinas
+                relacionadas à organização empresarial.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <div class="icon-box">
+                <i class="bi bi-chat-square-text" aria-hidden="true"></i>
+              </div>
+
+              <h3 class="h5">Atendimento consultivo</h3>
+
+              <p>
+                Primeiro contato para compreender a demanda e orientar
+                os próximos passos de forma transparente.
+              </p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="empresa" class="section section-sand">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+            <img
+              class="image-card"
+              src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=85"
+              width="1200"
+              height="800"
+              loading="lazy"
+              alt="Profissionais reunidos analisando informações de uma empresa">
+          </div>
+
+          <div class="col-lg-6">
+            <div class="eyebrow">Sobre a Nuvva</div>
+
+            <h2>
+              Organização, clareza e atendimento para empresas
+            </h2>
+
+            <p class="text-secondary">
+              A Nuvva Contabilidade LTDA, nome fantasia Nuvva Contabilidade,
+              é uma Sociedade Empresária Limitada localizada em Brejinho,
+              no Rio Grande do Norte.
+            </p>
+
+            <ul class="check-list mt-4">
+              <li>
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                <span>Atividade principal de contabilidade.</span>
+              </li>
+
+              <li>
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                <span>Consultoria em gestão empresarial.</span>
+              </li>
+
+              <li>
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                <span>Serviços combinados de escritório e apoio administrativo.</span>
+              </li>
+
+              <li>
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                <span>Consultoria e auditoria contábil e tributária.</span>
+              </li>
+
+              <li>
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                <span>CRC informado: RN-001293/O.</span>
+              </li>
+            </ul>
+
+            <a href="#contato" class="btn btn-primary rounded-pill px-4 mt-3">
+              Conversar com a equipe
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section">
+      <div class="container">
+        <div class="row g-4">
+
+          <div class="col-lg-5">
+            <div class="identity-card">
+              <div class="eyebrow">Identificação</div>
+
+              <h3 class="h4">Informações institucionais</h3>
+
+              <p>
+                Dados para facilitar a identificação da empresa responsável
+                pelo atendimento.
+              </p>
+
+              <ul class="mt-4">
+                <li>
+                  <strong>Razão social:</strong>
+                  Nuvva Contabilidade LTDA
+                </li>
+
+                <li>
+                  <strong>CNPJ:</strong>
+                  68.343.957/0001-74
+                </li>
+
+                <li>
+                  <strong>Natureza:</strong>
+                  Sociedade Empresária Limitada
+                </li>
+
+                <li>
+                  <strong>Porte:</strong>
+                  Microempresa
+                </li>
+
+                <li>
+                  <strong>CRC informado:</strong>
+                  RN-001293/O
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-4 h-100">
+
+              <div class="col-sm-6">
+                <div class="info-card p-4">
+                  <i class="bi bi-geo-alt fs-2"
+                     style="color:var(--gold-dark);"
+                     aria-hidden="true"></i>
+
+                  <h3 class="h5 mt-3">Localização</h3>
+
+                  <p>
+                    Rua Sol Nascente, s/n, Parque do Sol,
+                    Brejinho/RN, CEP 59219-000.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="info-card p-4">
+                  <i class="bi bi-briefcase fs-2"
+                     style="color:var(--gold-dark);"
+                     aria-hidden="true"></i>
+
+                  <h3 class="h5 mt-3">Atividade principal</h3>
+
+                  <p>
+                    Atividades de contabilidade.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="info-card p-4">
+                  <i class="bi bi-whatsapp fs-2"
+                     style="color:var(--gold-dark);"
+                     aria-hidden="true"></i>
+
+                  <h3 class="h5 mt-3">WhatsApp</h3>
+
+                  <p>
+                    (84) 98670-1534
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="info-card p-4">
+                  <i class="bi bi-envelope fs-2"
+                     style="color:var(--gold-dark);"
+                     aria-hidden="true"></i>
+
+                  <h3 class="h5 mt-3">E-mail</h3>
+
+                  <p>
+                    nuvvacontabilidade@gmail.com
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Como funciona</div>
+
+          <h2>
+            Um atendimento simples e transparente
+          </h2>
+
+          <p>
+            Entre em contato para apresentar sua necessidade e entender
+            as possibilidades de atendimento.
+          </p>
+        </div>
+
+        <div class="row g-5">
+
+          <div class="col-md-4">
+            <div class="step">
+              <div class="step-number">1</div>
+
+              <h3 class="h5">Você entra em contato</h3>
+
+              <p class="text-secondary">
+                Informe seu nome e explique brevemente o motivo do contato.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="step">
+              <div class="step-number">2</div>
+
+              <h3 class="h5">A demanda é compreendida</h3>
+
+              <p class="text-secondary">
+                A equipe avalia as informações iniciais e esclarece dúvidas.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="step">
+              <div class="step-number">3</div>
+
+              <h3 class="h5">Próximos passos</h3>
+
+              <p class="text-secondary">
+                Escopo, condições e atendimento são tratados diretamente
+                com a empresa.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Perguntas frequentes</div>
+
+          <h2>
+            Informações antes de falar com a equipe
+          </h2>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq1">
+                Quais serviços a Nuvva Contabilidade oferece?
+              </button>
+            </h3>
+
+            <div id="faq1"
+                 class="accordion-collapse collapse show"
+                 data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                A empresa atua com contabilidade, consultoria em gestão
+                empresarial, apoio administrativo e consultoria e auditoria
+                contábil e tributária.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2">
+                Onde a empresa está localizada?
+              </button>
+            </h3>
+
+            <div id="faq2"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                A empresa está localizada na Rua Sol Nascente, s/n,
+                Parque do Sol, Brejinho/RN, CEP 59219-000.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq3">
+                Como posso solicitar informações?
+              </button>
+            </h3>
+
+            <div id="faq3"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Você pode enviar uma mensagem pelo WhatsApp
+                (84) 98670-1534 ou preencher o formulário desta página.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq4">
+                A empresa atende somente clientes de Brejinho?
+              </button>
+            </h3>
+
+            <div id="faq4"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                A sede está localizada em Brejinho/RN. A possibilidade
+                de atendimento remoto ou em outras localidades deve ser
+                confirmada diretamente com a equipe.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq5">
+                O formulário gera contratação automática?
+              </button>
+            </h3>
+
+            <div id="faq5"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Não. O formulário serve para iniciar o contato. Eventual
+                contratação, escopo, valores e condições devem ser definidos
+                diretamente com a empresa.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq6">
+                Quais dados devo enviar?
+              </button>
+            </h3>
+
+            <div id="faq6"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Envie apenas nome, telefone, e-mail e uma descrição breve
+                da sua necessidade. Evite enviar documentos ou dados sensíveis
+                pelo formulário.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5">
+            <div class="eyebrow">Fale conosco</div>
+
+            <h2>
+              Solicite informações sobre o atendimento
+            </h2>
+
+            <p class="mt-3">
+              Preencha o formulário. Ao enviar, uma mensagem será preparada
+              para o WhatsApp da empresa.
+            </p>
+
+            <p class="mt-4">
+              <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>
+              (84) 98670-1534
+            </p>
+
+            <p>
+              <i class="bi bi-envelope me-2" aria-hidden="true"></i>
+              nuvvacontabilidade@gmail.com
+            </p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-card">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <label for="nome" class="form-label">Nome *</label>
+
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="nome"
+                      required
+                      autocomplete="name">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="telefone" class="form-label">
+                      Telefone *
+                    </label>
+
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="telefone"
+                      required
+                      autocomplete="tel">
+                  </div>
+
+                  <div class="col-12">
+                    <label for="email" class="form-label">
+                      E-mail *
+                    </label>
+
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      required
+                      autocomplete="email">
+                  </div>
+
+                  <div class="col-12">
+                    <label for="assunto" class="form-label">
+                      Assunto
+                    </label>
+
+                    <select class="form-select" id="assunto">
+                      <option>Atividades de contabilidade</option>
+                      <option>Consultoria em gestão empresarial</option>
+                      <option>Apoio administrativo</option>
+                      <option>Consultoria contábil e tributária</option>
+                      <option>Auditoria contábil e tributária</option>
+                      <option>Outro assunto</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="mensagem" class="form-label">
+                      Mensagem
+                    </label>
+
+                    <textarea
+                      class="form-control"
+                      id="mensagem"
+                      rows="4"
+                      maxlength="1000"></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="consentimento"
+                        required>
+
+                      <label
+                        class="form-check-label muted"
+                        for="consentimento">
+                        Autorizo o uso dessas informações para receber retorno
+                        sobre minha solicitação.
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button
+                      type="submit"
+                      class="btn btn-primary btn-lg rounded-pill px-4">
+                      Enviar pelo WhatsApp
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="privacidade" class="section policy">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Transparência</div>
+          <h2>Política de Privacidade</h2>
+        </div>
+
+        <h3>1. Identificação</h3>
+
+        <p>
+          Esta Política de Privacidade descreve como a
+          <strong>Nuvva Contabilidade LTDA</strong>, CNPJ
+          <strong>68.343.957/0001-74</strong>, trata os dados pessoais
+          coletados por este site.
+        </p>
+
+        <p>
+          Endereço: Rua Sol Nascente, s/n, Parque do Sol,
+          Brejinho/RN, CEP 59219-000.
+        </p>
+
+        <h3>2. Dados coletados</h3>
+
+        <p>
+          Podemos receber nome, telefone, e-mail, assunto e conteúdo da
+          mensagem quando você preenche o formulário. Também podem ser
+          armazenadas preferências relacionadas ao consentimento de cookies.
+        </p>
+
+        <h3>3. Finalidades</h3>
+
+        <p>
+          Os dados podem ser utilizados para responder solicitações, prestar
+          informações, manter o atendimento e garantir o funcionamento do site.
+          Ferramentas de análise e marketing somente devem ser utilizadas
+          mediante autorização, quando aplicável.
+        </p>
+
+        <h3>4. Compartilhamento</h3>
+
+        <p>
+          Quando o formulário for direcionado ao WhatsApp, as informações
+          serão encaminhadas à respectiva plataforma e estarão sujeitas também
+          às suas próprias políticas.
+        </p>
+
+        <h3>5. Armazenamento e segurança</h3>
+
+        <p>
+          São adotadas medidas razoáveis para proteger os dados contra acesso
+          não autorizado, perda, alteração ou divulgação indevida. Os dados
+          serão mantidos pelo período necessário à finalidade da coleta ou
+          às obrigações legais.
+        </p>
+
+        <h3>6. Direitos do titular</h3>
+
+        <p>
+          O titular pode solicitar confirmação do tratamento, acesso, correção,
+          atualização e eliminação quando aplicável, observadas as hipóteses
+          legais de conservação.
+        </p>
+
+        <h3>7. Contato</h3>
+
+        <p>
+          Para assuntos relacionados à privacidade, utilize:
+          <strong>nuvvacontabilidade@gmail.com</strong>.
+        </p>
+
+        <p class="muted">
+          Última atualização: [DATA DE ATUALIZAÇÃO]
+        </p>
+      </div>
+    </section>
+
+    <section id="termos" class="section policy section-sand">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Condições de uso</div>
+          <h2>Termos de Uso</h2>
+        </div>
+
+        <h3>1. Objetivo do site</h3>
+
+        <p>
+          Este site apresenta informações institucionais da Nuvva Contabilidade
+          e facilita o contato de pessoas interessadas em suas atividades.
+        </p>
+
+        <h3>2. Serviços</h3>
+
+        <p>
+          A empresa possui atividade principal de contabilidade e atividades
+          relacionadas à consultoria em gestão empresarial, apoio administrativo
+          e consultoria e auditoria contábil e tributária.
+        </p>
+
+        <p>
+          O escopo, a disponibilidade, os valores e as condições de eventual
+          contratação devem ser confirmados diretamente com a empresa.
+        </p>
+
+        <h3>3. Uso adequado</h3>
+
+        <p>
+          O usuário deve utilizar o site de forma legal e ética, sem tentar
+          comprometer sua segurança, funcionamento ou disponibilidade.
+        </p>
+
+        <h3>4. Conteúdo</h3>
+
+        <p>
+          As informações apresentadas são institucionais e não substituem
+          análise específica, proposta comercial ou orientação profissional
+          individualizada.
+        </p>
+      </div>
+    </section>
+
+    <section id="cookies" class="section policy">
+      <div class="container">
+        <div class="section-title">
+          <div class="eyebrow">Preferências</div>
+          <h2>Política de Cookies</h2>
+        </div>
+
+        <h3>O que são cookies?</h3>
+
+        <p>
+          Cookies são pequenos arquivos armazenados no dispositivo do usuário
+          para permitir funções técnicas, guardar preferências ou auxiliar
+          na compreensão da utilização de um site.
+        </p>
+
+        <h3>Cookies necessários</h3>
+
+        <p>
+          São utilizados para funções básicas do site, incluindo o registro
+          da preferência escolhida no aviso de cookies.
+        </p>
+
+        <h3>Cookies de análise</h3>
+
+        <p>
+          Podem ser usados para compreender a utilização do site, somente
+          após autorização do usuário.
+        </p>
+
+        <h3>Cookies de marketing</h3>
+
+        <p>
+          Podem ser usados para mensuração de publicidade, somente após
+          autorização do usuário.
+        </p>
+
+        <h3>Gerenciamento</h3>
+
+        <p>
+          O usuário pode aceitar todos os cookies, recusar os não essenciais
+          ou gerenciar as preferências no banner exibido nesta página.
+        </p>
+
+        <p class="muted">
+          Última atualização: [DATA DE ATUALIZAÇÃO]
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/5584986701534"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com a Nuvva pelo WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2">
+            <svg
+              width="42"
+              height="42"
+              viewBox="0 0 100 100"
+              role="img"
+              aria-label="Logo Nuvva Contabilidade">
+              <rect width="100" height="100" rx="24" fill="#e3a84c"/>
+              <path
+                d="M22 28h56L22 72h56"
+                fill="none"
+                stroke="#20292b"
+                stroke-width="9"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+            </svg>
+
+            <strong class="text-white">
+              NUVVA CONTABILIDADE
+            </strong>
+          </div>
+
+          <p class="mt-3">
+            Nuvva Contabilidade LTDA<br>
+            CNPJ: 68.343.957/0001-74
+          </p>
+
+          <p class="small">
+            CRC informado do contador: RN-001293/O
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-3">
+          <h5>Contato</h5>
+
+          <p>
+            (84) 98670-1534<br>
+            nuvvacontabilidade@gmail.com
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h5>Endereço</h5>
+
+          <p>
+            Rua Sol Nascente, s/n<br>
+            Parque do Sol — Brejinho/RN<br>
+            CEP 59219-000
+          </p>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-3 small">
+        <span>
+          © <span id="anoAtual"></span> Nuvva Contabilidade LTDA.
+          Todos os direitos reservados.
+        </span>
+
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#privacidade">Privacidade</a>
+          <a href="#termos">Termos de Uso</a>
+          <a href="#cookies">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div
+    id="cookieBanner"
+    class="cookie-banner"
+    role="dialog"
+    aria-label="Preferências de cookies">
+
+    <div class="row align-items-center g-3">
+      <div class="col-lg-7">
+        <strong>Privacidade e cookies</strong>
+
+        <p class="muted mb-0">
+          Utilizamos cookies necessários para o funcionamento do site.
+          Cookies de análise e marketing somente serão usados mediante autorização.
+        </p>
+
+        <div id="preferencePanel" class="preference-panel">
+          <div class="form-check form-switch mb-2">
+            <input class="form-check-input" type="checkbox" checked disabled>
+            <label class="form-check-label">
+              <strong>Necessários</strong> — sempre ativos
+            </label>
+          </div>
+
+          <div class="form-check form-switch mb-2">
+            <input class="form-check-input" type="checkbox" id="analyticsCookies">
+            <label class="form-check-label">
+              Cookies de análise
+            </label>
+          </div>
+
+          <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" id="marketingCookies">
+            <label class="form-check-label">
+              Cookies de marketing
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 d-flex flex-wrap gap-2 justify-content-lg-end">
+        <button
+          id="manageCookies"
+          class="btn btn-outline-secondary btn-sm">
+          Gerenciar
+        </button>
+
+        <button
+          id="rejectCookies"
+          class="btn btn-outline-secondary btn-sm">
+          Recusar não essenciais
+        </button>
+
+        <button
+          id="acceptCookies"
+          class="btn btn-primary btn-sm">
+          Aceitar todos
+        </button>
+
+        <button
+          id="saveCookies"
+          class="btn btn-primary btn-sm d-none">
+          Salvar preferências
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const anoAtual = document.getElementById("anoAtual");
+      const cookieBanner = document.getElementById("cookieBanner");
+      const preferencePanel = document.getElementById("preferencePanel");
+      const analyticsCookies = document.getElementById("analyticsCookies");
+      const marketingCookies = document.getElementById("marketingCookies");
+
+      const acceptCookies = document.getElementById("acceptCookies");
+      const rejectCookies = document.getElementById("rejectCookies");
+      const manageCookies = document.getElementById("manageCookies");
+      const saveCookies = document.getElementById("saveCookies");
+
+      const consentKey = "nuvva_cookie_consent";
+
+      anoAtual.textContent = new Date().getFullYear();
+
+      function salvarConsentimento(analytics, marketing) {
+        const consentimento = {
+          necessary: true,
+          analytics: analytics,
+          marketing: marketing,
+          date: new Date().toISOString()
+        };
+
+        localStorage.setItem(
+          consentKey,
+          JSON.stringify(consentimento)
+        );
+
+        cookieBanner.classList.remove("show");
+
+        /*
+          Estrutura preparada para Google Consent Mode,
+          Google Analytics 4, Google Ads e Google Tag Manager.
+
+          Ative somente após inserir seus IDs e revisar a configuração:
+
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: "cookie_consent_update",
+            analytics_storage: analytics ? "granted" : "denied",
+            ad_storage: marketing ? "granted" : "denied",
+            ad_user_data: marketing ? "granted" : "denied",
+            ad_personalization: marketing ? "granted" : "denied"
+          });
+        */
+      }
+
+      const consentimentoSalvo = localStorage.getItem(consentKey);
+
+      if (!consentimentoSalvo) {
+        cookieBanner.classList.add("show");
+      }
+
+      manageCookies.addEventListener("click", function () {
+        preferencePanel.classList.toggle("show");
+        saveCookies.classList.toggle("d-none");
+        acceptCookies.classList.toggle("d-none");
+        rejectCookies.classList.toggle("d-none");
+      });
+
+      acceptCookies.addEventListener("click", function () {
+        salvarConsentimento(true, true);
+      });
+
+      rejectCookies.addEventListener("click", function () {
+        salvarConsentimento(false, false);
+      });
+
+      saveCookies.addEventListener("click", function () {
+        salvarConsentimento(
+          analyticsCookies.checked,
+          marketingCookies.checked
+        );
+      });
+
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          if (!this.checkValidity()) {
+            this.classList.add("was-validated");
+            return;
+          }
+
+          const nome =
+            document.getElementById("nome").value.trim();
+
+          const telefone =
+            document.getElementById("telefone").value.trim();
+
+          const email =
+            document.getElementById("email").value.trim();
+
+          const assunto =
+            document.getElementById("assunto").value;
+
+          const mensagem =
+            document.getElementById("mensagem").value.trim();
+
+          const texto = [
+            "Olá, gostaria de solicitar informações.",
+            "",
+            "Nome: " + nome,
+            "Telefone: " + telefone,
+            "E-mail: " + email,
+            "Assunto: " + assunto,
+            "Mensagem: " + (mensagem || "Não informada")
+          ].join("\n");
+
+          const whatsappUrl =
+            "https://wa.me/5584986701534?text=" +
+            encodeURIComponent(texto);
+
+          window.open(
+            whatsappUrl,
+            "_blank",
+            "noopener,noreferrer"
+          );
+        });
+    });
+  </script>
+
+</body>
+</html>
